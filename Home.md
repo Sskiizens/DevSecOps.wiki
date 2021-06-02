@@ -24,6 +24,8 @@ Cette application est là pour servir de modéle et de cobaye pour ceux qui veul
 
 ### Schéma de l'application
 
+![appli_web_schema](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/Blank%20diagram.jpg)
+
 
 
 
