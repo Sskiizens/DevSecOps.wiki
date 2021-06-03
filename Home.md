@@ -24,7 +24,21 @@ Cette application est là pour servir de modéle et de cobaye pour ceux qui veul
 
 ### Schéma de l'application
 
-![appli_web_schema](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/Blank%20diagram.jpg)
+![appli_web_schéma](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/appli_web_sch%C3%A9ma2.png)
+
+L'application comprend 3 parties principales:
+
+* L'appli Main
+
+Cette partie de l'application concerne la partie utilisateur. N'importe qui est censé pouvoir y accéder. Ici les utilisateurs verront les photos de notre site ainsi que leur titre.
+Cette appli se décompose en 3 conteneurs:
+
+> 1. Conteneur db
+
+> Ce conteneur, qui contient un mysql, sert de base de données pour l'appli main. Il contiendra donc une liste des images du site pour pouvoir les afficher ensuite.
+
+2.  
+
 
 
 
