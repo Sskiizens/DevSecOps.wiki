@@ -8,6 +8,48 @@ cd app_web
 Télécharger le code source et supprimer le dossier 'ressources_wiki' qui ne sert que pour ce wiki:
 ```
 git init
-git pull https://
+git pull https://github.com/Sskiizens/DevSecOps.git
 rm -r ressources_wiki
 ```
+N'oubliez pas de modifier les adresses rabbitMQ (fichier ..................;) si vous souhaitez utiliser votre propre compte, sinon vous pouvez laisser le mien par défaut.
+!!! Il faut également modifier l'IP d'appel en localhost qui doit correspondre à l'adresse de votre machine dans le **fichier /main/main.py ligne 40**.
+
+## Lancer le backend
+
+Il faut commencer par installer docker-compose si vous ne l'avez pas:
+```
+sudo apt-get update
+sudo apt-get install docker-compose
+```
+Puis vous pourrez ensuite lancer les conteneurs (utilisez deux terminals pour pouvoir garder les logs affichés):
+```
+cd main
+docker-compose up 
+```
+```
+cd ../admin
+docker-compose up
+```
+
+## Lancer le frontend
+
+Installer npm si vous ne l'avez pas:
+```
+sudo apt-get update
+sudo apt-get install npm
+```
+Puis vous pouvez lancer l'application:
+```
+cd react-crud
+npm install
+npm start
+```
+L'application est maintenant fonctionnel et vous pouvez l'utiliser depuis votre navigateur.
+
+## Informations
+
+N'oubliez pas de régler votre pare-feu avec les configurations adéquates, ce n'est pas l'objet de ce tuto mais cela peut empécher les conteneurs de communiquer oule site web de s'afficher. Vous pouvez simplement lancer:
+``` 
+ufw disable
+```
+mais cela désactivera votre pare-feu et vous serez potentiellement vulnérables aux attaques.
