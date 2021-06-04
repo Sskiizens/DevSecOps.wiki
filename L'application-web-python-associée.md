@@ -8,11 +8,11 @@ L'application comprend 3 parties principales qui sont Main, Admin et Frontend, n
 
 * [Django](https://www.djangoproject.com/)
 
-Django est un cadre Web Python de haut niveau qui encourage le développement rapide et une conception propre et pragmatique. Conçu par des développeurs expérimentés, il prend en charge une grande partie des problèmes liés au développement Web, ce qui vous permet de vous concentrer sur l'écriture de votre application sans avoir à réinventer la roue. Il est gratuit et open source. 
+Django est un cadre Web Python de haut niveau qui encourage le développement rapide et une conception propre et pragmatique. Conçu par des développeurs expérimentés, il prend en charge une grande partie des problèmes liés au développement Web, ce qui vous permet de se concentrer sur l'écriture de notre application sans avoir à réinventer la roue. Il est gratuit et open source. 
 
 * [Flask](https://flask.palletsprojects.com/en/2.0.x/)
 
-Flask est un micro framework open-source de développement web en Python. Il est classé comme microframework car il est très léger.2 Flask a pour objectif de garder un noyau simple mais extensible. Il n'intègre pas de système d'authentification, pas de couche d'abstraction de base de données, ni d'outil de validation de formulaires. Cependant, de nombreuses extensions permettent d'ajouter facilement des fonctionnalités.
+Flask est un micro framework open-source de développement web en Python. Il est classé comme microframework car il est très léger. Flask a pour objectif de garder un noyau simple mais extensible. Il n'intègre pas de système d'authentification, pas de couche d'abstraction de base de données, ni d'outil de validation de formulaires. Cependant, de nombreuses extensions permettent d'ajouter facilement des fonctionnalités.
 
 * [MySQL](https://www.mysql.com/fr/)
 
