@@ -2,7 +2,7 @@
 
 ![appli_web_schéma](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/appli_web_sch%C3%A9ma2.png)
 
-L'application comprend 3 parties principales qui sont Main, Admin et Frontend, nous allons détaillé chacun d'eux.
+L'application comprend 3 parties principales qui sont Main, Admin et Frontend, nous allons détaillé chacune d'elles.
 
 ## Les technologies utilisées
 
