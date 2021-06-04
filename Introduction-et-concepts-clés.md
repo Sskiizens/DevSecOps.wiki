@@ -12,12 +12,19 @@ Le DevOps est un concept hérité des méthodes agiles, aujourd'hui bien connues
 En effet le DevOps reprend les concepts de management hérités de l'agile manifesto comme la flexibilité dans les décisions prises pour un projet, le partage des responsabilités, etc... (pour plus de détail voir [l'agile manifesto](https://agilemanifesto.org/)).
 Mais ce fameux DevOps à poussé le concept à l'extrême. A l'origine une simple contraction de Développeurs et Opérationnels pour montre la fin du cloisonement de ces deux spécialités clés du développement logiciel, il a ensuite vu sa définition devenir un vrai phénoméne de mode, qui regroupe aujourd'hui les définitions d'origines mais qui fait également référence à des technologies (conteneurs, pipeline CI/CD...) et des méthodes de travail (pair-programming, amélioration continue...).
 
-///////
-expliquer les cocnepts clés du devops important pour l'application
-=> conteneurs/infra as code
-=> microservices
-=> api
-/////////////////
+### Notions clés DevOps
+
+* **Infrastructure as code / Conteneurs**
+
+L'Infrastructure as code (IaC) est un ensemble de mécanismes permettant de gérer, par des scripts, une infrastructure virtuelle.
+
+Initialement dédié aux machines virtuelles (également nommées « Instances »), l'évolution des offres dans le domaine de la virtualisation a rendu possible la gestion d'une infrastructure à part entière, de l'instance au réseau, incluant entre autres la gestion du service DNS, du « Load-Balancing », des sous-réseaux et des groupes de sécurité.
+
+Souvent plébiscité dans le cadre du cloud computing, l'Infrastructure as code offre aux développeurs la possibilité d'automatiser leurs déploiements de manière à éviter les tâches manuelles ou encore de devoir écrire d'eux-mêmes les appels aux interfaces de programmation. Cette technologie constitue une réponse aux besoins des entreprises en termes de mise à l'échelle des applications axée sur l'automatisation et la simplification de l'infrastructure de projets informatiques. De manière générale, l'Infrastructure as code s'inscrit dans la mouvance plus générale du DevOps qui a pour objectif d'unifier le développement logiciel et l'administration système. 
+
+* **Microservices**
+
+* **API**
 
 ### Le DevSecOps
 
