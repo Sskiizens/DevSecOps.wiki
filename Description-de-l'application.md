@@ -73,3 +73,7 @@ Ici, on va gérer tout les "mécanismes" de l'application tel que, l'interaction
 3. Conteneur queue
 
 Ce conteneur est utilisé pour gérer les appels rabbitMQ, cela permet tout simplement de synchroniser les bases de données entre les deux applications qui ont des BDD distinctes. Iinsi si une modification a lieu sur une image côté administrateur, elle sera également prise en compte côté utilisateur.
+
+## Appli frontend
+
+Cette partie de l'application sert simplement d'affichage, tout le code est orienté vers l'affichage et les actions nécessaire à ce dernier. On retrouve ainsi une grande partie de code HTML ou CSS et des parties en javascript (tsx) qui vont permettre d'associer des actions qui ont lieu sur la page web au backend (ex: appuie sur le bouton like, un appel à l'API a lieu pour prendre en compte le like).
