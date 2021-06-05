@@ -12,7 +12,7 @@ Le DevOps est un concept hérité des méthodes agiles, aujourd'hui bien connues
 En effet le DevOps reprend les concepts de management hérités de l'agile manifesto comme la flexibilité dans les décisions prises pour un projet, le partage des responsabilités, etc... (pour plus de détail voir [l'agile manifesto](https://agilemanifesto.org/)).
 Mais ce fameux DevOps à poussé le concept à l'extrême. A l'origine une simple contraction de Développeurs et Opérationnels pour montre la fin du cloisonement de ces deux spécialités clés du développement logiciel, il a ensuite vu sa définition devenir un vrai phénoméne de mode, qui regroupe aujourd'hui les définitions d'origines mais qui fait également référence à des technologies (conteneurs, pipeline CI/CD...) et des méthodes de travail (pair-programming, amélioration continue...).
 
-### Notions clés DevOps
+### Notions clés DevOps utilisées pour l'application
 
 * **Infrastructure as code / Conteneurs**
 
