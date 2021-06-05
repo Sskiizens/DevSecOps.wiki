@@ -54,3 +54,22 @@ Ce conteneur sert de back end à l'application utilisateur. Il exécute le code 
 3. Conteneur queue 
 
 Ce conteneur est utilisé pour gérer les appels rabbitMQ, cela permet tout simplement de synchroniser les bases de données entre les deux applications qui ont des BDD distinctes. Ainsi si l'on like une image côté utilisateur, le like s'affichera aussi côté admin et vice versa si l'on supprime ou modifie une image côté admin.
+
+## L'appli Admin
+
+Ici, nous avons essayé de reproduire une interface d'administration, avec beaucoup plus de possibilités que les utilisateurs classiques. De ce côté la de l'application, il est possible d'ajouter, modifier ou supprimer des photos, c'est ici que la majorité de la partie API prend tout son sens avec différents appels REST (Representational state transfer), qui permettent de gérer les demandes.
+Cette application se base quant à elle sur Django, framework python web que nous décrivons dans la page 2 de ce wiki.
+
+A l'image de l'appli main, admin se décompose en 3 conteneurs:
+
+1. Conteneur db
+
+Idem que pour l'application main, mais les tables ont des noms différents. Ce conteneur, qui contient un mysql, sert de base de données pour l'appli main. Il contiendra donc une liste des images du site pour pouvoir les afficher ensuite. La table qui contient les images posséde 4 champs (id, nom, photo, likes). On accéde au bdd grâce à l'identifiant mysql root:root.
+
+2. Conteneur backend
+
+Ici, on va gérer tout les "mécanismes" de l'application tel que, l'interaction avec la BDD, la gestion des différents appels API REST et se qu'ils doivent retourner au frontend. On a également la gestion des erreurs...
+
+3. Conteneur queue
+
+Ce conteneur est utilisé pour gérer les appels rabbitMQ, cela permet tout simplement de synchroniser les bases de données entre les deux applications qui ont des BDD distinctes. Iinsi si une modification a lieu sur une image côté administrateur, elle sera également prise en compte côté utilisateur.
