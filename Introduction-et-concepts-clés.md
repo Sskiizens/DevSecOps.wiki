@@ -3,6 +3,7 @@
 ## Intro
 
 Le but de cette page est d'expliquer l'application liée à ce repository. Il y aura à la fois des explications sur l'application et son fonctionnement, les technologies utilisées, l'installation et la mise en route de l'application, mais également sur le DevOps/DevSecOps, ses origines, son rapport avec l'application, et ce qu'il permet de faire en terme de software engineering.
+N'hésitez pas à consulter d'autres sources pour en apprendre d'avantage sur le DevOps, chacun à sa propre idée de cette discipline et mentalité, et chacune a des choses à apporter. J'ai utilisé diverses sources pour composé ce wiki, vous retrouverez sans doutes des similitudes avec d'autres sites professionels.
 
 ## Le DevOps/DevSecOps
 
