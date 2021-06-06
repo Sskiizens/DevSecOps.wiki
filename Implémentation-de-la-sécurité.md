@@ -19,3 +19,16 @@ On peut ensuite lancer des scans sur nos fichiers/répertoires qui contiennent d
 bandit -r votre/path/appli_web/
 ```
 On obtiendra alors un rapport contenant les différentes erreurs, failles... ainsi que leur criticité.
+
+### Pour le Javascript
+
+Il est plus difficile de trouver des SAST pour le JS, certains outils open-source peuvent se réveler intéressants, mais la complexité du java script fait qu'il est nécessaire de faire des configurations manuelles complexes. Un outil qui nous semble adapter est [ESLint](https://eslint.org/). Nous allons expliquer comment l'installer mais laisserons à chacun le soin de le configurer lui-même si il le souhaite:
+```
+cd path/appli/.../react-crud
+npm install eslint --save-dev
+npx eslint --init
+```
+Ces commandes permettent d'installer le module ESLint. L'installation vous demandera de répondre à plusieurs questions sur l'application que l'on souhaite analyser. Une fois l'installation réalisée, un fichier de configuration _.eslintrc_ avec l'extension correspondant à votre choix de configuration sera créé, c'ets ici qu'il faudra inscrire les configurations du SAST, il est ensuite le l'éxecuter avec la commande:
+```
+npx eslint filename.js
+```
