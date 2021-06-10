@@ -1,4 +1,4 @@
-Nous allons ici détaillé les processus que nous avons mit en place pour analyser la sécurité de notre application à travers les différents types de tests existants. 
+Maintenant que nous avons définit les différents types d'outils de sécurité, nous allons montrer comment installer quelques outils spécialisés qui vous permettront de tester la sécurité de votre application, mais également d'avoir une premiére approche de chaque type d'outil et de son fonctionnement. Nous ne rentrerons pas dans les détails des configurations des outils.
 
 //
 
