@@ -11,8 +11,10 @@ git init
 git pull https://github.com/Sskiizens/DevSecOps.git
 rm -r ressources_wiki
 ```
-N'oubliez pas de modifier les adresses rabbitMQ (fichier ..................;) si vous souhaitez utiliser votre propre compte, sinon vous pouvez laisser le mien par défaut.
-!!! Il faut également modifier l'IP d'appel en localhost qui doit correspondre à l'adresse de votre machine dans le **fichier /main/main.py ligne 40**.
+N'oubliez pas de modifier les adresses rabbitMQ ('_admin/consumer.py_', '_admin/products/producer.py_', '_main/consumer.py_', '_main/producer.py_') si vous souhaitez utiliser votre propre compte, sinon vous pouvez laisser le mien par défaut. 
+
+**Il faut également modifier l'IP d'appel en localhost qui doit correspondre à l'adresse de votre machine dans le fichier /main/main.py ligne 40**.
+
 
 ## Lancer le backend
 
