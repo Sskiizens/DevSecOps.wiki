@@ -2,7 +2,7 @@ Nous allons ici détaillé les processus que nous avons mit en place pour analys
 
 //
 
-**Attention, en aucun cas l'implémentation de ces outils signifie que vous avez un niveau de sécurité suffisant. Ils nécessitent d'être adapté à votre infrastructure et configuré par des professionels de la sécurité. L'utilisation de ces outils n'engage que vous**
+**Attention, en aucun cas l'implémentation de ces outils signifie que vous avez un niveau de sécurité suffisant. Ils nécessitent d'être adaptés à votre infrastructure et configurés par des professionels de la sécurité. L'utilisation de ces outils n'engage que vous**
 
 //
 
