@@ -40,6 +40,9 @@ On peut ensuite lancer des scans sur nos fichiers/répertoires qui contiennent d
 bandit -r votre/path/appli_web/
 ```
 On obtiendra alors un rapport contenant les différentes erreurs, failles... ainsi que leur criticité.
+Un exemple d'output sera:
+
+![output_bandit](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/image_output_bandit.jpeg)
 
 ### Pour le Javascript
 
@@ -55,5 +58,15 @@ npx eslint filename.js
 ```
 
 ## Mise en place test DAST
+
+Nous allons utiliser un DAST qui est pré-installé sur kali. C'est [Nikto](https://github.com/sullo/nikto). Dans tous les cas, l'installation ne prend qu'une ligne. Il suffit ensuite que l'on lance des scans sur les URLs que l'on souhaite tester:
+```
+sudo apt-get install nikto
+nikto -h [votreURL]
+```
+Vous aurez alors un output avec différents tests. Nikto n'est pas le meilleur DAST, mais il est open source et simple d'utilisation, il permettra donc de vous familiariser avec ce type d'outil. 
+L'output de nikto ressemble à cela:
+
+![output_nikto](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/image_ouput_nikto.jpeg)
 
 
