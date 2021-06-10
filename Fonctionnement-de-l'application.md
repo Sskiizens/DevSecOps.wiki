@@ -13,7 +13,9 @@ On accéde à cette page via l'URL 'http://localhost:3000/admin/products' (vous 
 
 ![image page admin](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki//image_page_admin.jpeg)
 
-Le design de cette page se situe au niveau de l'appli frontend et plus précisement dans le fichier _'react-crud/src/admin/Products.tsx'_. Ce n'est pas le seul fichier mais on trouvera dedans le code HTML de notre page dans une fonciton return(). (Allez consulter le fichier, la partie HTMl ets trop longue pour être affichée)
+Le design de cette page se situe au niveau de l'appli frontend et plus précisement dans le fichier _'react-crud/src/admin/Products.tsx'_. Ce n'est pas le seul fichier, mais on trouvera dedans celui-ci le code HTML des éléments importants de notre page dans une fonction return():
+
+![codeHtml_admin](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/image_codeHtml_admin.jpeg)
 
 En ce qui concerne l'affichage des images et de leurs caractéristiques, un appel API à lieu pour récuperer l'ensemble des images. L'appel à également lieu dans le fichier _'react-crud/src/admin/Products.tsx'_, mais cette fois, c'ets la petite partie useEffect() qui réalise cet appel:
 
@@ -27,5 +29,20 @@ Cet appel API fait bien sur réfèrence à notre appli admin, et si on va voir l
 
 ## Modification d'une image
 
+Pour la modification d'image, on reste dans la partie admin. La mise en forme reste donc identique pour ce qui est de la page principale. Imaginons que l'on souhaite modifier son produit, on va donc cliquer sur le bouton _'edit'_:
+
+![buttonEdit_admin](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/image_buttonEdit_admin.jpeg)
+
+Le code de ce bouton dans le fichier _'react-crud/src/admin/Products.tsx'_ est:
+
+![buttonEdit_codeAdmin](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/image_buttonEdit_codeAdmin.jpeg)
+
+Le fonctionnement est simple, l'activation de ce bouton va nous rediriger vers l'URL, _'https://localhost:3000/admin/products/**id_image**/edit'_. Cet URL, comme les autres, est définie dans le fichier _'react-crud/src/App.tsx'_:
+
+![pathSite](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/image_pathSite.jpeg)
+
+Ce path est associé au fichier _'react-crud/src/admin/ProductsEdit.tsx'_, qui va donc gérer notre page d'édition d'image qui ressemble à cela:
+
+![modifImage](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/image_modifImage_Admin.jpeg)
 
 
