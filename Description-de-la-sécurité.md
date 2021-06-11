@@ -1,5 +1,12 @@
 # Tests de sécurité 
 
+Les tests sont au centre de l'implémentation de la sécurité dans le DevOps. Ils existent différents types et familles de tests qui sont complémentaires et permettent de tester la sécurité sur l'ensemble des points de défaillances(code, réseau, données, cve, ...). 
+Pour autant, ces tests doivent être mit en place avec précaution, avce notamment le respect de certaines régles dont:
+ * **L'automatisation des tests**. En effet, l'automatisation est le mot d'ordre lorsque l'on parle de Devops, pour optimiser le temps et permettre une exécution rapide il faut que les tests soient le plus possible lancés automatiquement.
+ * **L'intégration des tests aux outils existants**. On en le répétera jamais assez, la sécurité ne doit pas être une contrainte pour les équipes DevOps. Il faut donc que l'éxecution des tests mais surtout la disponibilité des résultats soit sur les dashboards et pieplines existants. Il ne faut pas que la consultation et la compréhension des résultats soient une contrainte. 
+En conservant les outils existants on facilite l'appropriation des outils par les équipes.
+ * **Execution des tests le plus tôt possible dans le cycle de développement**. favorisé les tests tot et les rendre le plus efficace possible pour minimiser l'impact et le cout.
+
 ### Définition SAST
 
 L’audit du code source (SAST) des applications est important si l'on souhaite détecter et corriger leurs vulnérabilités pendant la phase de développement : plus tôt une vulnérabilité est découverte et moins elle sera couteuse à corriger.
