@@ -7,6 +7,12 @@ Pour autant, ces tests doivent être mit en place avec précaution, avce notamme
 En conservant les outils existants on facilite l'appropriation des outils par les équipes.
  * **Execution des tests le plus tôt possible dans le cycle de développement**. favorisé les tests tot et les rendre le plus efficace possible pour minimiser l'impact et le cout.
 
+### Définition SCA
+
+L'analyse du code source est le test automatisé du code source dans le but de déboguer un programme ou une application informatique avant sa distribution ou sa vente. Le code source est constitué d'instructions créées à l'aide d'un éditeur de texte ou d'un outil de programmation visuel, puis enregistrées dans un fichier. Le code source est la forme la plus permanente d'un programme, même si le programme peut être modifié, amélioré ou mis à niveau ultérieurement.
+
+L'analyse du code source peut être statique ou dynamique. Dans l'analyse statique, le débogage est effectué en examinant le code sans exécuter le programme. Cela permet de révéler les erreurs à un stade précoce du développement du programme, éliminant souvent la nécessité de multiples révisions ultérieures. 
+
 ### Définition SAST
 
 L’audit du code source (SAST) des applications est important si l'on souhaite détecter et corriger leurs vulnérabilités pendant la phase de développement : plus tôt une vulnérabilité est découverte et moins elle sera couteuse à corriger.
