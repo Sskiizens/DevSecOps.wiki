@@ -8,7 +8,7 @@ Maintenant que nous avons définit les différents types d'outils de sécurité,
 
 # Tests de sécurité 
 
-## Mise en place test SAST
+## Mise en place test SCA
 
 ### Pour le code python
 
