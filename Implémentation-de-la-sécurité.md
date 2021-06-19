@@ -126,6 +126,15 @@ Si vous voulez pouvoir lancer sonarqube directmeent depuis unecommande, n'hésit
 En se rendant dans n'importe quel navigateur, on trouve sonarqube en utilisant `http://ipServer:9000`.
 L'interface doit ressembler à cela:
 
+![image_interNolog_sonar](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/image_interNolog_sonar.jpg)
+
+Utilisez le login: `admin``admin` pour pouvoir vous connecter et commencer à travailler avec sonarqube.
+
+La prochaine partie consistera en l'installation d'un agent de scan sur la machine contenant le projet.
+
+### Installation Scanner sonarqube
+
+
 ## Mise en place test DAST
 
 Nous allons utiliser un DAST qui est pré-installé sur kali. C'est [Nikto](https://github.com/sullo/nikto). Dans tous les cas, l'installation ne prend qu'une ligne. Il suffit ensuite que l'on lance des scans sur les URLs que l'on souhaite tester:
