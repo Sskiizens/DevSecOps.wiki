@@ -44,6 +44,88 @@ Ces commandes permettent d'installer le module ESLint. L'installation vous deman
 npx eslint filename.js
 ```
 
+## Mise en place tests SAST
+
+On va utiliser sonarqube pour mettre en place des tests SAST. Il existe deux facon d'installer et lancer sonarqube, on va donc montrer d'abord comment créer un serveur avec sonarqube, puis comment lancer un conteneur, ce qui est une solution beaucoup plus simple mais moins personnalisable.
+
+### Installation de Sonarqube sur serveur Ubuntu
+
+On commence par lancer des installations et mises à jour système:
+```
+sudo apt-get update
+sudo apt-get install unzip software-properties-common wget default-jdk
+sudo apt-get install postgresql postgresql-contrib
+```
+On se connecte au user postgres:
+```
+su - postgres
+psql
+```
+Et on va créer un user pour sonarqube:
+```
+CREATE USER sonarqube WITH PASSWORD 'root';
+CREATE DATABASE sonarqube OWNER sonarqube;
+GRANT ALL PRIVILEGES ON DATABASE sonarqube TO sonarqube;
+\q
+```
+Puis on télécharge le paquet sonarqube que l'on place dans un path personnalisé:
+```
+mkdir /downloads/sonarqube -p
+cd /downloads/sonarqube
+wget https://binaries.sonarsource.com/Distribution/sonarqube/sonarqube-7.9.1.zip
+unzip sonarqube-7.9.1.zip
+mv sonarqube-7.9.1 /opt/sonarqube
+```
+On crée le user sonarqube associé à notre appli:
+```
+adduser --system --no-create-home --group --disabled-login sonarqube
+chown -R sonarqube:sonarqube /opt/sonarqube
+```
+On modifie le fichier sonar.sh:
+```
+nano /opt/sonarqube/bin/linux-x86-64/sonar.sh
+```
+On le modifie pour que:
+`RUN_AS_USER=sonarqube`
+Puis on modifie le fichier conar.properties:
+```
+nano /opt/sonarqube/conf/sonar.properties
+```
+On le modifie pour que:
+
+`sonar.jdbc.username=sonarqube`
+
+`sonar.jdbc.password=kamisama123`
+
+`sonar.jdbc.url=jdbc:postgresql://localhost/sonarqube`
+
+`sonar.web.javaAdditionalOpts=-server`
+
+`sonar.web.host=0.0.0.0`
+
+On crée le fichier sysctl.conf:
+```
+nano /etc/sysctl.conf
+```
+Dans lequel on inscrit:
+
+`sonarqube   -   nofile   65536`
+
+`sonarqube   -   nproc    4096`
+
+On redémarre sa machine:
+```
+reboot
+```
+Puis on peut lancer sonarqube:
+```
+/opt/sonarqube/bin/linux-x86-64/sonar.sh start
+```
+Si vous voulez pouvoir lancer sonarqube directmeent depuis unecommande, n'hésitez pas à ajouter a votre fichier .bashrc le path du bin du dossier sonarqube.
+
+En se rendant dans n'importe quel navigateur, on trouve sonarqube en utilisant `http://ipServer:9000`.
+L'interface doit ressembler à cela:
+
 ## Mise en place test DAST
 
 Nous allons utiliser un DAST qui est pré-installé sur kali. C'est [Nikto](https://github.com/sullo/nikto). Dans tous les cas, l'installation ne prend qu'une ligne. Il suffit ensuite que l'on lance des scans sur les URLs que l'on souhaite tester:
