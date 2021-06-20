@@ -121,7 +121,7 @@ Puis on peut lancer sonarqube:
 ```
 /opt/sonarqube/bin/linux-x86-64/sonar.sh start
 ```
-Si vous voulez pouvoir lancer sonarqube directmeent depuis unecommande, n'hésitez pas à ajouter a votre fichier .bashrc le path du bin du dossier sonarqube.
+Si vous voulez pouvoir lancer sonarqube directmeent depuis une commande, n'hésitez pas à ajouter a votre fichier .bashrc le path du bin du dossier sonarqube.
 
 En se rendant dans n'importe quel navigateur, on trouve sonarqube en utilisant `http://ipServer:9000`.
 L'interface doit ressembler à cela:
@@ -134,6 +134,11 @@ La prochaine partie consistera en l'installation d'un agent de scan sur la machi
 
 ### Installation Scanner sonarqube
 
+Il faut à partir de là se place sur le client (la machine qui contient le projet/code à analyser). 
+N'hésitez pas à suivre le lien d'installation officiel du site que vous trouverez [ici](https://si.iutrs.unistra.fr/2020/05/13/sonarqube-procedure-danalyse-generique-avec-sonar-scanner/), sinon vous pouvez continuer à lire.
+
+Commencez à vous connecter à votre sonarqube via le navigateur. 
+Je met maintenant des screens pour vous montrer comment j'ai configuré, ca sera plus compréhensible que du text:
 
 ## Mise en place test DAST
 
