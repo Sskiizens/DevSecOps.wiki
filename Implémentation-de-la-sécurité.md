@@ -46,7 +46,7 @@ npx eslint filename.js
 
 ## Mise en place tests SAST
 
-On va utiliser sonarqube pour mettre en place des tests SAST. Il existe deux facon d'installer et lancer sonarqube, on va donc montrer d'abord comment créer un serveur avec sonarqube, puis comment lancer un conteneur, ce qui est une solution beaucoup plus simple mais moins personnalisable.
+On va utiliser [sonarqube](https://www.sonarqube.org/) pour mettre en place des tests SAST. Il existe deux facon d'installer et lancer sonarqube, on va donc montrer d'abord comment créer un serveur avec sonarqube, puis comment lancer un conteneur, ce qui est une solution beaucoup plus simple mais moins personnalisable.
 
 ### Installation de Sonarqube sur serveur Ubuntu
 
