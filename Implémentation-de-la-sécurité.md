@@ -140,6 +140,44 @@ N'hésitez pas à suivre le lien d'installation officiel du site que vous trouve
 Commencez à vous connecter à votre sonarqube via le navigateur. 
 Je met maintenant des screens pour vous montrer comment j'ai configuré, ca sera plus compréhensible que du text:
 
+![image_sonarqube_config1](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/image_sonarqube_config1.jpg)
+
+![image_sonarqube_config2](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/image_sonarqube_config2.jpg)
+
+![image_sonarqube_config3](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/image_sonarqube_config3.jpg)
+
+Vous avez sur cette page tout ce qui est nécessaire à l'installation de sonar-scanner sur votre machine. Commencez par cliquer sur le fichier download et choisissez la version Linux64-bit. Cela va vous télécharger sonar-scanner. Il faut ensuite:
+```
+sudo apt-get update
+sudo apt-get install unzip
+unzip sonar-*.zip
+cd sonar-scanner-4.6.2.2472-linux/conf (le nom de votre fichier sera peut être différent)
+nano sonar-scanner.properties
+```
+Modifié le fichier de la facon suivante:
+
+`sonar.host.url=http://ipServerSonarqube:9000`
+
+Ajoutez le dossier bin a votre Path:
+```
+cd /home/nameYourUser/
+nano .bashrc
+```
+Et ajoutez la ligne suiavnte:
+
+`PATH="$PATH:/home/nameYourUser/Downloads/sonar-scanner-4.6.2.2472-linux/bin/"`
+
+Rendez-vous maintenant dans le dossier racine de votre projet et créez un fichier sonar-project.properties, dans mon cas:
+```
+cd  /home/nameYourUser/desktop/appli_web/
+nano sonar-project.properties
+```
+Et remplissez le de la maniére suivante, en remplacant par vos informations:
+
+/////
+
+Et voila, maintenant lancez simplement la commande `sonar-scanner` depuis votre dossier racine de projet pour lancer un scan.
+
 ## Mise en place test DAST
 
 Nous allons utiliser un DAST qui est pré-installé sur kali. C'est [Nikto](https://github.com/sullo/nikto). Dans tous les cas, l'installation ne prend qu'une ligne. Il suffit ensuite que l'on lance des scans sur les URLs que l'on souhaite tester:
