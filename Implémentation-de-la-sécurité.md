@@ -12,7 +12,7 @@ Maintenant que nous avons définit les différents types d'outils de sécurité,
 
 ### Pour le code python
 
-Nous avons mit en place un SAST de code python du nom de [Bandit](https://github.com/PyCQA/bandit). 
+Nous avons mit en place un SCA de code python du nom de [Bandit](https://github.com/PyCQA/bandit). 
 L'installation se déroule de la facon suivante, on va créer un répertoire qui contient un environnement virtuel sur lequel on va installer bandit. Il faudra donc démarrer l'environnement virtuel pour lancer bandit:
 ```
 mkdir bandit
@@ -33,7 +33,7 @@ Un exemple d'output sera:
 
 ### Pour le Javascript
 
-Il est plus difficile de trouver des SAST pour le JS, certains outils open-source peuvent se réveler intéressants, mais la complexité du java script fait qu'il est nécessaire de faire des configurations manuelles complexes. Un outil qui nous semble adapter est [ESLint](https://eslint.org/). Nous allons expliquer comment l'installer mais laisserons à chacun le soin de le configurer lui-même si il le souhaite:
+Il est plus difficile de trouver des SCA pour le JS, certains outils open-source peuvent se réveler intéressants, mais la complexité du java script fait qu'il est nécessaire de faire des configurations manuelles complexes. Un outil qui nous semble adapter est [ESLint](https://eslint.org/). Nous allons expliquer comment l'installer mais laisserons à chacun le soin de le configurer lui-même si il le souhaite:
 ```
 cd path/appli/.../react-crud
 npm install eslint --save-dev
