@@ -174,9 +174,14 @@ nano sonar-project.properties
 ```
 Et remplissez le de la maniére suivante, en remplacant par vos informations:
 
-/////
+![image_fichierConfig_sonarscanner](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/image_fichierConfig_sonarscanner.jpg)
 
 Et voila, maintenant lancez simplement la commande `sonar-scanner` depuis votre dossier racine de projet pour lancer un scan.
+Si vous vous rendez sur l'interface sonarqube sur internet, vous verrez le résultat de votre scan sur votre projet:
+
+![image_sonarqube_resultscan](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/image_sonarqube_resultscan.jpg)
+
+Et voila, un SAST fonctionnel.
 
 ## Mise en place test DAST
 
