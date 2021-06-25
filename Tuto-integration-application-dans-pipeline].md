@@ -18,5 +18,28 @@ Maintenant que nous avons nos projets, il va falloir pusher le code correspondan
 mkdir app_web
 cd app_web
 git init
-git pull 
+git pull https://github.com/Sskiizens/DevSecOps.git
+cd admin
+git init --initial-branch=main
+git remote add origin https://gitlab.com/sskiizens/appliPython_admin.git //Mettez votre url de projet sinon vous pushez sur mon git
+git add .
+git commit -m "Initial Commit"
+git push -u origin main
+cd ../main
+git init --initial-branch=main
+git remote add origin https://gitlab.com/sskiizens/appliPython_main.git //Mettez votre url de projet sinon vous pushez sur mon git
+git add .
+git commit -m "Initial Commit"
+git push -u origin main
+cd ../react-crud
+git init --initial-branch=main
+git remote add origin https://gitlab.com/sskiizens/appliPython_frontend.git //Mettez votre url de projet sinon vous pushez sur mon git
+git add .
+git commit -m "Initial Commit"
+git push -u origin main
 ```
+Bravo, vous avez maintenant 3 projets contenant chacun un mciroservice qui constitue votre application.
+
+Passons maintenant à l'intégration.
+
+## Création Pipeline Admin
