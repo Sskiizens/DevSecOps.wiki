@@ -1,8 +1,8 @@
-Maintenant que nous avons définit les différents types d'outils de sécurité, nous allons montrer comment installer quelques outils spécialisés qui vous permettront de tester la sécurité de votre application, mais également d'avoir une premiére approche de chaque type d'outil et de son fonctionnement. Nous ne rentrerons pas dans les détails des configurations des outils.
+Maintenant que nous avons définit les différents types d'outils de sécurité, nous allons montrer comment installer quelques outils spécialisés qui vous permettront de tester la sécurité de votre application, mais également d'avoir une première approche de chaque type d'outil et de son fonctionnement. Nous ne rentrerons pas dans les détails des configurations des outils.
 
 //
 
-**Attention, en aucun cas l'implémentation de ces outils signifie que vous avez un niveau de sécurité suffisant. Ils nécessitent d'être adaptés à votre infrastructure et configurés par des professionels de la sécurité. L'utilisation de ces outils n'engage que vous**
+**Attention, en aucun cas l'implémentation de ces outils signifie que vous avez un niveau de sécurité suffisant. Ils nécessitent d'être adaptés à votre infrastructure et configurés par des professionnels de la sécurité. L'utilisation de ces outils n'engage que vous**
 
 //
 
@@ -13,7 +13,7 @@ Maintenant que nous avons définit les différents types d'outils de sécurité,
 ### Pour le code python
 
 Nous avons mit en place un SCA de code python du nom de [Bandit](https://github.com/PyCQA/bandit). 
-L'installation se déroule de la facon suivante, on va créer un répertoire qui contient un environnement virtuel sur lequel on va installer bandit. Il faudra donc démarrer l'environnement virtuel pour lancer bandit:
+L'installation se déroule de la façon suivante, on va créer un répertoire qui contient un environnement virtuel sur lequel on va installer bandit. Il faudra donc démarrer l'environnement virtuel pour lancer bandit:
 ```
 mkdir bandit
 cd bandit
@@ -33,20 +33,20 @@ Un exemple d'output sera:
 
 ### Pour le Javascript
 
-Il est plus difficile de trouver des SCA pour le JS, certains outils open-source peuvent se réveler intéressants, mais la complexité du java script fait qu'il est nécessaire de faire des configurations manuelles complexes. Un outil qui nous semble adapter est [ESLint](https://eslint.org/). Nous allons expliquer comment l'installer mais laisserons à chacun le soin de le configurer lui-même si il le souhaite:
+Il est plus difficile de trouver des SCA pour le JS, certains outils open-source peuvent se révéler intéressants, mais la complexité du java script fait qu'il est nécessaire de faire des configurations manuelles complexes. Un outil qui nous semble adapter est [ESLint](https://eslint.org/). Nous allons expliquer comment l'installer mais laisserons à chacun le soin de le configurer lui-même si il le souhaite:
 ```
 cd path/appli/.../react-crud
 npm install eslint --save-dev
 npx eslint --init
 ```
-Ces commandes permettent d'installer le module ESLint. L'installation vous demandera de répondre à plusieurs questions sur l'application que l'on souhaite analyser. Une fois l'installation réalisée, un fichier de configuration _.eslintrc_ avec l'extension correspondant à votre choix de configuration sera créé, c'ets ici qu'il faudra inscrire les configurations du SAST, il est ensuite le l'éxecuter avec la commande:
+Ces commandes permettent d'installer le module ESLint. L'installation vous demandera de répondre à plusieurs questions sur l'application que l'on souhaite analyser. Une fois l'installation réalisée, un fichier de configuration _.eslintrc_ avec l'extension correspondant à votre choix de configuration sera créé, c’est ici qu'il faudra inscrire les configurations du SAST, il est ensuite le l’exécuter avec la commande:
 ```
 npx eslint filename.js
 ```
 
 ## Mise en place tests SAST
 
-On va utiliser [sonarqube](https://www.sonarqube.org/) pour mettre en place des tests SAST. Il existe deux facon d'installer et lancer sonarqube, on va donc montrer d'abord comment créer un serveur avec sonarqube, puis comment lancer un conteneur, ce qui est une solution beaucoup plus simple mais moins personnalisable.
+On va utiliser [sonarqube](https://www.sonarqube.org/) pour mettre en place des tests SAST. Il existe deux façon d'installer et lancer sonarqube, on va donc montrer d'abord comment créer un serveur avec sonarqube, puis comment lancer un conteneur, ce qui est une solution beaucoup plus simple mais moins personnalisable.
 
 ### Installation de Sonarqube sur serveur Ubuntu
 
@@ -121,7 +121,7 @@ Puis on peut lancer sonarqube:
 ```
 /opt/sonarqube/bin/linux-x86-64/sonar.sh start
 ```
-Si vous voulez pouvoir lancer sonarqube directmeent depuis une commande, n'hésitez pas à ajouter a votre fichier .bashrc le path du bin du dossier sonarqube.
+Si vous voulez pouvoir lancer sonarqube directement depuis une commande, n'hésitez pas à ajouter a votre fichier .bashrc le path du bin du dossier sonarqube.
 
 En se rendant dans n'importe quel navigateur, on trouve sonarqube en utilisant `http://ipServer:9000`.
 L'interface doit ressembler à cela:
@@ -138,7 +138,7 @@ Il faut à partir de là se place sur le client (la machine qui contient le proj
 N'hésitez pas à suivre le lien d'installation officiel du site que vous trouverez [ici](https://si.iutrs.unistra.fr/2020/05/13/sonarqube-procedure-danalyse-generique-avec-sonar-scanner/), sinon vous pouvez continuer à lire.
 
 Commencez à vous connecter à votre sonarqube via le navigateur. 
-Je met maintenant des screens pour vous montrer comment j'ai configuré, ca sera plus compréhensible que du text:
+Je met maintenant des screens pour vous montrer comment j'ai configuré, ça sera plus compréhensible que du texte:
 
 ![image_sonarqube_config1](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/image_sonarqube_config1.jpg)
 
@@ -154,7 +154,7 @@ unzip sonar-*.zip
 cd sonar-scanner-4.6.2.2472-linux/conf (le nom de votre fichier sera peut être différent)
 nano sonar-scanner.properties
 ```
-Modifié le fichier de la facon suivante:
+Modifié le fichier de la façon suivante:
 
 `sonar.host.url=http://ipServerSonarqube:9000`
 
@@ -163,7 +163,7 @@ Ajoutez le dossier bin a votre Path:
 cd /home/nameYourUser/
 nano .bashrc
 ```
-Et ajoutez la ligne suiavnte:
+Et ajoutez la ligne suivante:
 
 `PATH="$PATH:/home/nameYourUser/Downloads/sonar-scanner-4.6.2.2472-linux/bin/"`
 
@@ -172,7 +172,7 @@ Rendez-vous maintenant dans le dossier racine de votre projet et créez un fichi
 cd  /home/nameYourUser/desktop/appli_web/
 nano sonar-project.properties
 ```
-Et remplissez le de la maniére suivante, en remplacant par vos informations:
+Et remplissez le de la manière suivante, en remplaçant par vos informations:
 
 ![image_fichierConfig_sonarscanner](https://github.com/Sskiizens/DevSecOps/blob/main/ressources_wiki/image_fichierConfig_sonarscanner.jpg)
 
