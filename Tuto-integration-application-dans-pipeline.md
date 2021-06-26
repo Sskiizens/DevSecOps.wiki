@@ -146,3 +146,5 @@ Cette étape peut sembler complexe (elle l'a été dans sa création sans aucun 
 Et voila, le pipeline fonctionne. Il se lancera à chaque modification ayant lieu sur le code. Il reste encore des choses à faire donc il affichera des erreurs mais vous verrez, il finira par fonctionner. En attendant votre fichier **.gitlab-ci.yml** ressemble à cela:
 
 //////////// Image 
+
+### Modifications code source
