@@ -23,7 +23,7 @@ Il faut commencer par installer docker-compose si vous ne l'avez pas:
 sudo apt-get update
 sudo apt-get install docker-compose
 ```
-Puis vous pourrez ensuite lancer les conteneurs (utilisez deux terminals pour pouvoir garder les logs affichés):
+Puis vous pourrez ensuite lancer les conteneurs (utilisez deux terminaux pour pouvoir garder les logs affichés):
 ```
 cd main
 docker-compose up 
@@ -50,7 +50,7 @@ L'application est maintenant fonctionnel et vous pouvez l'utiliser depuis votre 
 
 ## Informations
 
-N'oubliez pas de régler votre pare-feu avec les configurations adéquates, ce n'est pas l'objet de ce tuto mais cela peut empécher les conteneurs de communiquer oule site web de s'afficher. Vous pouvez simplement lancer:
+N'oubliez pas de régler votre pare-feu avec les configurations adéquates, ce n'est pas l'objet de ce tuto mais cela peut empêcher les conteneurs de communiquer ou le site web de s'afficher. Vous pouvez simplement lancer:
 ``` 
 ufw disable
 ```
