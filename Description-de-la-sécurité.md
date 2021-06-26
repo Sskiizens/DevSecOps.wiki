@@ -1,11 +1,11 @@
 # Tests de sécurité 
 
 Les tests sont au centre de l'implémentation de la sécurité dans le DevOps. Ils existent différents types et familles de tests qui sont complémentaires et permettent de tester la sécurité sur l'ensemble des points de défaillances(code, réseau, données, cve, ...). 
-Pour autant, ces tests doivent être mit en place avec précaution, avce notamment le respect de certaines régles dont:
+Pour autant, ces tests doivent être mit en place avec précaution, avec notamment le respect de certaines règles dont:
  * **L'automatisation des tests**. En effet, l'automatisation est le mot d'ordre lorsque l'on parle de Devops, pour optimiser le temps et permettre une exécution rapide il faut que les tests soient le plus possible lancés automatiquement.
- * **L'intégration des tests aux outils existants**. On en le répétera jamais assez, la sécurité ne doit pas être une contrainte pour les équipes DevOps. Il faut donc que l'éxecution des tests mais surtout la disponibilité des résultats soit sur les dashboards et pieplines existants. Il ne faut pas que la consultation et la compréhension des résultats soient une contrainte. 
+ * **L'intégration des tests aux outils existants**. On en le répétera jamais assez, la sécurité ne doit pas être une contrainte pour les équipes DevOps. Il faut donc que l’exécution des tests mais surtout la disponibilité des résultats soit sur les dashboards et pipelines existants. Il ne faut pas que la consultation et la compréhension des résultats soient une contrainte. 
 En conservant les outils existants on facilite l'appropriation des outils par les équipes.
- * **Execution des tests le plus tôt possible dans le cycle de développement**. favorisé les tests tot et les rendre le plus efficace possible pour minimiser l'impact et le cout.
+ * **Exécution des tests le plus tôt possible dans le cycle de développement**. favorisé les tests tôt et les rendre le plus efficace possible pour minimiser l'impact et le cout.
 
 ### Définition SCA
 
