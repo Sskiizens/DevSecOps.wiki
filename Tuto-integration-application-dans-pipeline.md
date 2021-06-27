@@ -48,6 +48,8 @@ Passons maintenant à l'intégration.
 
 ## Création Pipeline Admin
 
+### Le fichier .gitlab-ci.yml
+
 On va commencer par l'application admin. Commencez par créer un nouveau fichier dans le dossier racine du projet appliPython_admin et nommez le **.gitlab-ci.yml**.
 C'est dans ce fichier que l'on va déclarer notre pipeline CI/CD. On commence par déclarer l'image docker que l'on va utiliser, dans notre cas tmaier/docker-compose:
 ```
@@ -148,3 +150,5 @@ Et voila, le pipeline fonctionne. Il se lancera à chaque modification ayant lie
 //////////// Image 
 
 ### Modifications code source
+
+### Création gitlab runner
