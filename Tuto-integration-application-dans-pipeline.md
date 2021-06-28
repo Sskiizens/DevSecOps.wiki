@@ -151,4 +151,61 @@ Et voila, le pipeline fonctionne. Il se lancera à chaque modification ayant lie
 
 ### Modifications code source
 
+Il y a deux fichiers qui sont à modifier.
+ 
+Le premier est le /docker-compose.yml. Dans ce fichier on va notamment modifier les noms des dockers, et gérer les connexions et IP des conteneurs pour qu'ils puissent intéragir correctement quand nous allons le détacher du compose.
+
+Le second est le fichier /admin/settings.py. Dans ce fichier on va simplement modifier le HOST de la database pour qu'il corresponde à l'IP du conteneur. 
+
+Je laisse cette partie comme cela pour le moment. Copiez-collez les fichiers de gitlab.
+
 ### Création gitlab runner
+
+Il faut d'abord commencer par monter une VM ubuntu. J'utilise personnellement VMWare. Une fois cela fait lancez un shell en entrez les commandes suivantes pour installer gitlab-runner:
+```
+sudo apt-get update
+sudo apt-get install curl 
+curl -L "https://packages.gitlab.com/install/repositories/runner/gitlab-runner/script.deb.sh" | sudo bash
+sudo -E apt-get install gitlab-runner
+```
+Et voila, gitlab-runner est installé et fonctionnel. Vous pouvez le vérifier grâce à la commande:
+```
+sudo systemctl status gitlab-runner
+```
+Il va maintenant falloir que vous alliez chercher des informations sur votre gitlab. Connectez vous sur le projet admin, et rendez-vous dans:
+
+**Settings -> CICD -> Runners (expand)**
+
+Ici vous pouvez récupérer votre URL et TOKEN. Ils vous seront nécessaires pour la suite.
+Revenez sur votre machine ubuntu et configurez maintenant votre runner:
+```
+sudo gitlab-runner register
+```
+Saisissez maintenant votre URL puis votre TOKEN. Choisissez ensuite l'option **shell**. 
+
+Votre gitlab-runner est fonctionnel, maintenant vous pouvez recharger la page de configuration des runners sur gitlab et vous le verrez apparaitre. Il est maintenant prêt à réaliser les tâches du pipeline.
+
+### Dernières configurations (SSH, variables, ...)
+
+Il va falloir installer SSH pour pouvoir communiquer entre votre machine ubuntu et votre pipeline gitlab. Je ne vais pas détailler l'installation du SSH car il convient à chacun de gérer cela et une mauvaise configuration peut être dangereux pour votre ordinateur. 
+
+Récupérez votre clé privé, incluant les lignes **begin** et **end**. Allez maintenant sur votre projet admin sur gitlab, et allez dans:
+
+**Settings -> CICD -> Variables (expand)**
+
+Cliquez sur add variable avec les parametres:
+
+`Key: ID_RSA`
+`Value: votreCléPrivéSSH`
+
+Cliquez à nouveau sur add variable avec cette fois les parametres:
+
+`Key: SERVER_IP`
+`Value: IPServerUbuntu`
+
+Cliquez à nouveau sur add variable avec cette fois les parametres:
+
+`Key: SERVER_USER`
+`Value: nomUserServer`
+
+Ce sont les variables que l'on utilisera dans le code. 
