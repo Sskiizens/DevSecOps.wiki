@@ -153,7 +153,7 @@ Et voila, le pipeline fonctionne. Il se lancera à chaque modification ayant lie
 
 Il y a deux fichiers qui sont à modifier.
  
-Le premier est le /docker-compose.yml. Dans ce fichier on va notamment modifier les noms des dockers, et gérer les connexions et IP des conteneurs pour qu'ils puissent intéragir correctement quand nous allons le détacher du compose.
+Le premier est le /docker-compose.yml. Dans ce fichier on va notamment modifier les noms des dockers, et gérer les connexions et IP des conteneurs pour qu'ils puissent interagir correctement quand nous allons le détacher du compose.
 
 Le second est le fichier /admin/settings.py. Dans ce fichier on va simplement modifier le HOST de la database pour qu'il corresponde à l'IP du conteneur. 
 
@@ -193,17 +193,17 @@ Récupérez votre clé privé, incluant les lignes **begin** et **end**. Allez m
 
 **Settings -> CICD -> Variables (expand)**
 
-Cliquez sur add variable avec les parametres:
+Cliquez sur add variable avec les paramètres:
 
 `Key: ID_RSA`
 `Value: votreCléPrivéSSH`
 
-Cliquez à nouveau sur add variable avec cette fois les parametres:
+Cliquez à nouveau sur add variable avec cette fois les paramètres:
 
 `Key: SERVER_IP`
 `Value: IPServerUbuntu`
 
-Cliquez à nouveau sur add variable avec cette fois les parametres:
+Cliquez à nouveau sur add variable avec cette fois les paramètres:
 
 `Key: SERVER_USER`
 `Value: nomUserServer`
